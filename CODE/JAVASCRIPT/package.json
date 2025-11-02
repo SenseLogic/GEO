@@ -1,0 +1,28 @@
+{
+    "name": "senselogic-geo",
+    "description": "Geographic functions.",
+    "version": "0.1.0",
+    "author": "Eric Pelzer <ecstatic.coder@gmail.com>",
+    "license": "LGPL-3.0-only",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/senselogic/GEO.git"
+    },
+    "bugs": {
+        "url": "https://github.com/senselogic/GEO/issues"
+    },
+    "homepage": "https://github.com/senselogic/GEO",
+    "type": "module",
+    "main": "index.js",
+    "files": [
+        "index.js",
+        "test.js",
+        "README.md"
+    ],
+    "keywords": [
+        "geo"
+    ],
+    "scripts": {
+        "test": "node test.js"
+    }
+}
